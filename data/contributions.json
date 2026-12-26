@@ -1,6 +1,6 @@
 {
   "username": "drew-1618",
-  "total_past_year": 2008,
+  "total_past_year": 2009,
   "days": [
     {
       "date": "2025-12-21",
@@ -1589,8 +1589,8 @@
     },
     {
       "date": "2026-12-25",
-      "count": 0,
-      "level": 0
+      "count": 1,
+      "level": 1
     },
     {
       "date": "2025-12-27",
@@ -1851,6 +1851,11 @@
       "date": "2026-12-19",
       "count": 5,
       "level": 1
+    },
+    {
+      "date": "2026-12-26",
+      "count": 0,
+      "level": 0
     }
   ]
 }
